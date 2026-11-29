@@ -18,40 +18,8 @@
         <ttl></ttl>
         
         <item>
-            <title><![CDATA[Farewell]]></title>
-            <description><![CDATA[936 points | <a href=https://news.ycombinator.com/item?id=50676672 target=_blank>380 comments</a>]]></description>
-            <pubDate>2026-11-28T11:42:26Z</pubDate>
-            <guid isPermaLink="false">https://github.com/p-e-w/heretic/issues/601</guid>
-            <link>https://github.com/p-e-w/heretic/issues/601</link>
-            
-            
-            
-            <author><![CDATA[nolist_policy]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Claude Code sabotage: preliminary benchmarking]]></title>
-            <description><![CDATA[839 points | <a href=https://news.ycombinator.com/item?id=50676390 target=_blank>286 comments</a>]]></description>
-            <pubDate>2026-11-28T10:37:40Z</pubDate>
-            <guid isPermaLink="false">https://xinyadu.github.io/blog/claude-code-sabotage.html</guid>
-            <link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
-            
-            
-            
-            <author><![CDATA[abedelez]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
             <title><![CDATA[Audible removes download option for purchased audiobooks]]></title>
-            <description><![CDATA[826 points | <a href=https://news.ycombinator.com/item?id=50676723 target=_blank>355 comments</a>]]></description>
+            <description><![CDATA[1125 points | <a href=https://news.ycombinator.com/item?id=50676723 target=_blank>438 comments</a>]]></description>
             <pubDate>2026-11-28T11:51:27Z</pubDate>
             <guid isPermaLink="false">https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</guid>
             <link>https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</link>
@@ -66,31 +34,15 @@
         </item>
         
         <item>
-            <title><![CDATA[Google's DeepCrossAttention achieves comparable model quality up to 3x faster]]></title>
-            <description><![CDATA[568 points | <a href=https://news.ycombinator.com/item?id=50672565 target=_blank>197 comments</a>]]></description>
-            <pubDate>2026-11-27T23:06:29Z</pubDate>
-            <guid isPermaLink="false">https://research.google/blog/supercharging-transformer-residual-connections/</guid>
-            <link>https://research.google/blog/supercharging-transformer-residual-connections/</link>
+            <title><![CDATA[Farewell]]></title>
+            <description><![CDATA[1032 points | <a href=https://news.ycombinator.com/item?id=50676672 target=_blank>411 comments</a>]]></description>
+            <pubDate>2026-11-28T11:42:26Z</pubDate>
+            <guid isPermaLink="false">https://github.com/p-e-w/heretic/issues/601</guid>
+            <link>https://github.com/p-e-w/heretic/issues/601</link>
             
             
             
-            <author><![CDATA[ComputedCamp995]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Unkernel: Real Linux kernel, compiled to WebAssembly]]></title>
-            <description><![CDATA[547 points | <a href=https://news.ycombinator.com/item?id=50674218 target=_blank>148 comments</a>]]></description>
-            <pubDate>2026-11-28T03:19:20Z</pubDate>
-            <guid isPermaLink="false">https://unkernel.dev</guid>
-            <link>https://unkernel.dev</link>
-            
-            
-            
-            <author><![CDATA[nreece]]></author>
+            <author><![CDATA[nolist_policy]]></author>
             
                 
             
@@ -98,15 +50,15 @@
         </item>
         
         <item>
-            <title><![CDATA[Knuth: Moratorium on Error Reports]]></title>
-            <description><![CDATA[503 points | <a href=https://news.ycombinator.com/item?id=50674452 target=_blank>242 comments</a>]]></description>
-            <pubDate>2026-11-28T03:49:21Z</pubDate>
-            <guid isPermaLink="false">https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</guid>
-            <link>https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</link>
+            <title><![CDATA[Does Task Framing Change How Claude Code Works? A Preliminary Study]]></title>
+            <description><![CDATA[918 points | <a href=https://news.ycombinator.com/item?id=50676390 target=_blank>359 comments</a>]]></description>
+            <pubDate>2026-11-28T10:37:40Z</pubDate>
+            <guid isPermaLink="false">https://xinyadu.github.io/blog/claude-code-sabotage.html</guid>
+            <link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
             
             
             
-            <author><![CDATA[ultraficial]]></author>
+            <author><![CDATA[abedelez]]></author>
             
                 
             
@@ -114,8 +66,8 @@
         </item>
         
         <item>
-            <title><![CDATA[Silently degrading the model's capabilities IS sabotage]]></title>
-            <description><![CDATA[413 points | <a href=https://news.ycombinator.com/item?id=50678901 target=_blank>144 comments</a>]]></description>
+            <title><![CDATA[Silently degrading the model's capabilities is sabotage]]></title>
+            <description><![CDATA[655 points | <a href=https://news.ycombinator.com/item?id=50678901 target=_blank>267 comments</a>]]></description>
             <pubDate>2026-11-28T15:55:54Z</pubDate>
             <guid isPermaLink="false">https://twitter.com/TimSweeneyEpic/status/2126682647862862063</guid>
             <link>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</link>
@@ -130,8 +82,40 @@
         </item>
         
         <item>
-            <title><![CDATA[Donald Knuth suspends error bounties due to an influx of AI-generated reports]]></title>
-            <description><![CDATA[373 points | <a href=https://news.ycombinator.com/item?id=50680168 target=_blank>89 comments</a>]]></description>
+            <title><![CDATA[Unkernel: Real Linux kernel, compiled to WebAssembly]]></title>
+            <description><![CDATA[580 points | <a href=https://news.ycombinator.com/item?id=50674218 target=_blank>157 comments</a>]]></description>
+            <pubDate>2026-11-28T03:19:20Z</pubDate>
+            <guid isPermaLink="false">https://unkernel.dev</guid>
+            <link>https://unkernel.dev</link>
+            
+            
+            
+            <author><![CDATA[nreece]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Moratorium]]></title>
+            <description><![CDATA[561 points | <a href=https://news.ycombinator.com/item?id=50674452 target=_blank>373 comments</a>]]></description>
+            <pubDate>2026-11-28T03:49:21Z</pubDate>
+            <guid isPermaLink="false">https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</guid>
+            <link>https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</link>
+            
+            
+            
+            <author><![CDATA[ultraficial]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Moratorium]]></title>
+            <description><![CDATA[471 points | <a href=https://news.ycombinator.com/item?id=50680168 target=_blank>13 comments</a>]]></description>
             <pubDate>2026-11-28T17:53:02Z</pubDate>
             <guid isPermaLink="false">https://cs.stanford.edu/~knuth/moratorium.html</guid>
             <link>https://cs.stanford.edu/~knuth/moratorium.html</link>
@@ -146,15 +130,31 @@
         </item>
         
         <item>
-            <title><![CDATA[Atari Homebrew Awards Cancelled]]></title>
-            <description><![CDATA[237 points | <a href=https://news.ycombinator.com/item?id=50673688 target=_blank>308 comments</a>]]></description>
-            <pubDate>2026-11-28T02:03:25Z</pubDate>
-            <guid isPermaLink="false">https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</guid>
-            <link>https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</link>
+            <title><![CDATA[Show HN: I made a tiny live replica of SFO]]></title>
+            <description><![CDATA[313 points | <a href=https://news.ycombinator.com/item?id=50681616 target=_blank>104 comments</a>]]></description>
+            <pubDate>2026-11-28T20:19:37Z</pubDate>
+            <guid isPermaLink="false">https://tinysfo.com/</guid>
+            <link>https://tinysfo.com/</link>
             
             
             
-            <author><![CDATA[bpierre]]></author>
+            <author><![CDATA[eiiot]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Gmail "Send as" ends January 2027]]></title>
+            <description><![CDATA[284 points | <a href=https://news.ycombinator.com/item?id=50681509 target=_blank>184 comments</a>]]></description>
+            <pubDate>2026-11-28T20:07:37Z</pubDate>
+            <guid isPermaLink="false">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</guid>
+            <link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
+            
+            
+            
+            <author><![CDATA[tombakerbuilds]]></author>
             
                 
             
@@ -163,7 +163,7 @@
         
         <item>
             <title><![CDATA[GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims]]></title>
-            <description><![CDATA[228 points | <a href=https://news.ycombinator.com/item?id=50676752 target=_blank>66 comments</a>]]></description>
+            <description><![CDATA[264 points | <a href=https://news.ycombinator.com/item?id=50676752 target=_blank>88 comments</a>]]></description>
             <pubDate>2026-11-28T11:57:04Z</pubDate>
             <guid isPermaLink="false">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
             <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
@@ -178,15 +178,15 @@
         </item>
         
         <item>
-            <title><![CDATA[I am scared: Careless People – Sarah Wynn-Williams on living under a gag order]]></title>
-            <description><![CDATA[214 points | <a href=https://news.ycombinator.com/item?id=50671301 target=_blank>130 comments</a>]]></description>
-            <pubDate>2026-11-27T20:25:15Z</pubDate>
-            <guid isPermaLink="false">https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours</guid>
-            <link>https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours</link>
+            <title><![CDATA[Diablo II]]></title>
+            <description><![CDATA[256 points | <a href=https://news.ycombinator.com/item?id=50676199 target=_blank>98 comments</a>]]></description>
+            <pubDate>2026-11-28T09:54:19Z</pubDate>
+            <guid isPermaLink="false">https://www.filfre.net/2026/11/diablo-ii/</guid>
+            <link>https://www.filfre.net/2026/11/diablo-ii/</link>
             
             
             
-            <author><![CDATA[Lio]]></author>
+            <author><![CDATA[doppp]]></author>
             
                 
             
@@ -194,15 +194,15 @@
         </item>
         
         <item>
-            <title><![CDATA[Woman evicted after landlord's AI assistant told her she could delay rent]]></title>
-            <description><![CDATA[213 points | <a href=https://news.ycombinator.com/item?id=50673521 target=_blank>176 comments</a>]]></description>
-            <pubDate>2026-11-28T01:32:56Z</pubDate>
-            <guid isPermaLink="false">https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai</guid>
-            <link>https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai</link>
+            <title><![CDATA[Atari Homebrew Awards Cancelled]]></title>
+            <description><![CDATA[240 points | <a href=https://news.ycombinator.com/item?id=50673688 target=_blank>314 comments</a>]]></description>
+            <pubDate>2026-11-28T02:03:25Z</pubDate>
+            <guid isPermaLink="false">https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</guid>
+            <link>https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</link>
             
             
             
-            <author><![CDATA[Tiwariparth6165]]></author>
+            <author><![CDATA[bpierre]]></author>
             
                 
             
