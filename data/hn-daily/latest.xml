@@ -18,40 +18,8 @@
         <ttl></ttl>
         
         <item>
-            <title><![CDATA[Rex is now available to everyone]]></title>
-            <description><![CDATA[999 points | <a href=https://news.ycombinator.com/item?id=50749139 target=_blank>349 comments</a>]]></description>
-            <pubDate>2026-12-03T17:20:53Z</pubDate>
-            <guid isPermaLink="false">https://www.superlogical.com/updates/rex-available-to-everyone</guid>
-            <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
-            
-            
-            
-            <author><![CDATA[kylebarron]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Prelude 9B open European model]]></title>
-            <description><![CDATA[941 points | <a href=https://news.ycombinator.com/item?id=50749376 target=_blank>258 comments</a>]]></description>
-            <pubDate>2026-12-03T17:32:51Z</pubDate>
-            <guid isPermaLink="false">https://openeurollm.eu/blog/prelude-announcement</guid>
-            <link>https://openeurollm.eu/blog/prelude-announcement</link>
-            
-            
-            
-            <author><![CDATA[magru]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
             <title><![CDATA[Qwen4-35B-A3B]]></title>
-            <description><![CDATA[880 points | <a href=https://news.ycombinator.com/item?id=50755448 target=_blank>215 comments</a>]]></description>
+            <description><![CDATA[964 points | <a href=https://news.ycombinator.com/item?id=50755448 target=_blank>237 comments</a>]]></description>
             <pubDate>2026-12-04T02:12:12Z</pubDate>
             <guid isPermaLink="false">https://huggingface.co/Qwen/Qwen4-35B-A3B</guid>
             <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
@@ -67,7 +35,7 @@
         
         <item>
             <title><![CDATA[I quit big tech to build with AI]]></title>
-            <description><![CDATA[764 points | <a href=https://news.ycombinator.com/item?id=50754860 target=_blank>392 comments</a>]]></description>
+            <description><![CDATA[829 points | <a href=https://news.ycombinator.com/item?id=50754860 target=_blank>436 comments</a>]]></description>
             <pubDate>2026-12-04T00:55:48Z</pubDate>
             <guid isPermaLink="false">https://drawsolve.com/blog/building-with-ai</guid>
             <link>https://drawsolve.com/blog/building-with-ai</link>
@@ -82,31 +50,15 @@
         </item>
         
         <item>
-            <title><![CDATA[How far behind are open-weight models?]]></title>
-            <description><![CDATA[759 points | <a href=https://news.ycombinator.com/item?id=50748168 target=_blank>595 comments</a>]]></description>
-            <pubDate>2026-12-03T16:22:57Z</pubDate>
-            <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</guid>
-            <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
+            <title><![CDATA[Did AI rediscover a cryptographic attack NSA had known since 2015?]]></title>
+            <description><![CDATA[683 points | <a href=https://news.ycombinator.com/item?id=50762585 target=_blank>493 comments</a>]]></description>
+            <pubDate>2026-12-04T16:00:11Z</pubDate>
+            <guid isPermaLink="false">https://an.dywa.ng/ecc.html</guid>
+            <link>https://an.dywa.ng/ecc.html</link>
             
             
             
-            <author><![CDATA[ModelForge]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model]]></title>
-            <description><![CDATA[546 points | <a href=https://news.ycombinator.com/item?id=50747624 target=_blank>188 comments</a>]]></description>
-            <pubDate>2026-12-03T15:52:34Z</pubDate>
-            <guid isPermaLink="false">https://github.com/MiniMax-AI/MiniMax-M4</guid>
-            <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
-            
-            
-            
-            <author><![CDATA[cmrdporcupine]]></author>
+            <author><![CDATA[cbeuw]]></author>
             
                 
             
@@ -114,31 +66,15 @@
         </item>
         
         <item>
-            <title><![CDATA[Post-quantum key exchange in Tailscale v1.106]]></title>
-            <description><![CDATA[485 points | <a href=https://news.ycombinator.com/item?id=50750276 target=_blank>93 comments</a>]]></description>
-            <pubDate>2026-12-03T18:29:02Z</pubDate>
-            <guid isPermaLink="false">https://tailscale.com/blog/pqc-key-exchange</guid>
-            <link>https://tailscale.com/blog/pqc-key-exchange</link>
+            <title><![CDATA[US banks are sharing Social Security numbers with advertising giants Reddit, X]]></title>
+            <description><![CDATA[620 points | <a href=https://news.ycombinator.com/item?id=50759957 target=_blank>244 comments</a>]]></description>
+            <pubDate>2026-12-04T12:37:52Z</pubDate>
+            <guid isPermaLink="false">https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</guid>
+            <link>https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</link>
             
             
             
-            <author><![CDATA[tatersolid]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[NixOS 26.11]]></title>
-            <description><![CDATA[480 points | <a href=https://news.ycombinator.com/item?id=50751083 target=_blank>218 comments</a>]]></description>
-            <pubDate>2026-12-03T19:24:34Z</pubDate>
-            <guid isPermaLink="false">https://nixos.org/blog/announcements/2026/nixos-2611/</guid>
-            <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
-            
-            
-            
-            <author><![CDATA[lostmsu]]></author>
+            <author><![CDATA[DeepLogin]]></author>
             
                 
             
@@ -146,15 +82,31 @@
         </item>
         
         <item>
-            <title><![CDATA[Laravel for COBOL]]></title>
-            <description><![CDATA[466 points | <a href=https://news.ycombinator.com/item?id=50748433 target=_blank>162 comments</a>]]></description>
-            <pubDate>2026-12-03T16:37:44Z</pubDate>
-            <guid isPermaLink="false">https://github.com/pihedy/laravel-cobol</guid>
-            <link>https://github.com/pihedy/laravel-cobol</link>
+            <title><![CDATA[Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)]]></title>
+            <description><![CDATA[550 points | <a href=https://news.ycombinator.com/item?id=50760520 target=_blank>312 comments</a>]]></description>
+            <pubDate>2026-12-04T13:35:38Z</pubDate>
+            <guid isPermaLink="false">https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</guid>
+            <link>https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</link>
             
             
             
-            <author><![CDATA[choult]]></author>
+            <author><![CDATA[sheep1165]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Richest 0.01% of Americans now hold more than in 1929]]></title>
+            <description><![CDATA[546 points | <a href=https://news.ycombinator.com/item?id=50761388 target=_blank>401 comments</a>]]></description>
+            <pubDate>2026-12-04T14:37:23Z</pubDate>
+            <guid isPermaLink="false">https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j</guid>
+            <link>https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j</link>
+            
+            
+            
+            <author><![CDATA[afavour]]></author>
             
                 
             
@@ -163,7 +115,7 @@
         
         <item>
             <title><![CDATA[Keeping HTTPS Connections Safe in Chrome]]></title>
-            <description><![CDATA[419 points | <a href=https://news.ycombinator.com/item?id=50756729 target=_blank>227 comments</a>]]></description>
+            <description><![CDATA[501 points | <a href=https://news.ycombinator.com/item?id=50756729 target=_blank>274 comments</a>]]></description>
             <pubDate>2026-12-04T05:16:56Z</pubDate>
             <guid isPermaLink="false">https://blog.google/security/keeping-https-connections-safe-in-chrome/</guid>
             <link>https://blog.google/security/keeping-https-connections-safe-in-chrome/</link>
@@ -178,15 +130,15 @@
         </item>
         
         <item>
-            <title><![CDATA[Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090]]></title>
-            <description><![CDATA[378 points | <a href=https://news.ycombinator.com/item?id=50751970 target=_blank>91 comments</a>]]></description>
-            <pubDate>2026-12-03T20:30:54Z</pubDate>
-            <guid isPermaLink="false">https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</guid>
-            <link>https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</link>
+            <title><![CDATA[Intellectual Debt After Generative AI]]></title>
+            <description><![CDATA[444 points | <a href=https://news.ycombinator.com/item?id=50757517 target=_blank>327 comments</a>]]></description>
+            <pubDate>2026-12-04T07:24:44Z</pubDate>
+            <guid isPermaLink="false">https://www.noemamag.com/intellectual-debt-after-generative-ai/</guid>
+            <link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
             
             
             
-            <author><![CDATA[bobbitybobob]]></author>
+            <author><![CDATA[theanonymousone]]></author>
             
                 
             
@@ -194,15 +146,63 @@
         </item>
         
         <item>
-            <title><![CDATA[macOS 27.3: New "Accessibility" Permission Warning]]></title>
-            <description><![CDATA[343 points | <a href=https://news.ycombinator.com/item?id=50752861 target=_blank>247 comments</a>]]></description>
-            <pubDate>2026-12-03T21:41:18Z</pubDate>
-            <guid isPermaLink="false">https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</guid>
-            <link>https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</link>
+            <title><![CDATA[Avoiding embarrassment is getting expensive]]></title>
+            <description><![CDATA[427 points | <a href=https://news.ycombinator.com/item?id=50757548 target=_blank>246 comments</a>]]></description>
+            <pubDate>2026-12-04T07:29:18Z</pubDate>
+            <guid isPermaLink="false">https://tornikeo.com/avoiding-embarrassment/</guid>
+            <link>https://tornikeo.com/avoiding-embarrassment/</link>
             
             
             
-            <author><![CDATA[latexr]]></author>
+            <author><![CDATA[tornikeo]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"]]></title>
+            <description><![CDATA[356 points | <a href=https://news.ycombinator.com/item?id=50756365 target=_blank>318 comments</a>]]></description>
+            <pubDate>2026-12-04T04:14:12Z</pubDate>
+            <guid isPermaLink="false">https://futurism.com/artificial-intelligence/openai-financial-trouble</guid>
+            <link>https://futurism.com/artificial-intelligence/openai-financial-trouble</link>
+            
+            
+            
+            <author><![CDATA[ryan_j_naughton]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[CleanYourTV: Remove Ads and Bloat from Android TV and Google TV]]></title>
+            <description><![CDATA[345 points | <a href=https://news.ycombinator.com/item?id=50762368 target=_blank>137 comments</a>]]></description>
+            <pubDate>2026-12-04T15:44:29Z</pubDate>
+            <guid isPermaLink="false">https://cleanyour.tv</guid>
+            <link>https://cleanyour.tv</link>
+            
+            
+            
+            <author><![CDATA[kls0e]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[How I almost found the eMudhra d=4 Private Key]]></title>
+            <description><![CDATA[339 points | <a href=https://news.ycombinator.com/item?id=50758376 target=_blank>67 comments</a>]]></description>
+            <pubDate>2026-12-04T09:15:31Z</pubDate>
+            <guid isPermaLink="false">https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</guid>
+            <link>https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</link>
+            
+            
+            
+            <author><![CDATA[hannob]]></author>
             
                 
             
