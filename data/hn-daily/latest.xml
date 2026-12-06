@@ -19,7 +19,7 @@
         
         <item>
             <title><![CDATA[Your Attention Costs $100k]]></title>
-            <description><![CDATA[939 points | <a href=https://news.ycombinator.com/item?id=50772169 target=_blank>414 comments</a>]]></description>
+            <description><![CDATA[1060 points | <a href=https://news.ycombinator.com/item?id=50772169 target=_blank>445 comments</a>]]></description>
             <pubDate>2026-12-05T10:41:53Z</pubDate>
             <guid isPermaLink="false">https://tornikeo.com/your-attention-costs-100k/</guid>
             <link>https://tornikeo.com/your-attention-costs-100k/</link>
@@ -34,40 +34,8 @@
         </item>
         
         <item>
-            <title><![CDATA[My OpenAI Dot made a discovery without me asking]]></title>
-            <description><![CDATA[788 points | <a href=https://news.ycombinator.com/item?id=50768834 target=_blank>406 comments</a>]]></description>
-            <pubDate>2026-12-05T00:32:42Z</pubDate>
-            <guid isPermaLink="false">https://echo.ls/dots-cwc/</guid>
-            <link>https://echo.ls/dots-cwc/</link>
-            
-            
-            
-            <author><![CDATA[maplet]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Google Play Integrity locks out alternative operating systems]]></title>
-            <description><![CDATA[743 points | <a href=https://news.ycombinator.com/item?id=50770970 target=_blank>370 comments</a>]]></description>
-            <pubDate>2026-12-05T06:44:19Z</pubDate>
-            <guid isPermaLink="false">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</guid>
-            <link>https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</link>
-            
-            
-            
-            <author><![CDATA[DeepLogin]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
             <title><![CDATA[Joint statement from Anthropic and OpenAI on recent advances in cryptography]]></title>
-            <description><![CDATA[616 points | <a href=https://news.ycombinator.com/item?id=50775641 target=_blank>490 comments</a>]]></description>
+            <description><![CDATA[930 points | <a href=https://news.ycombinator.com/item?id=50775641 target=_blank>676 comments</a>]]></description>
             <pubDate>2026-12-05T17:22:31Z</pubDate>
             <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
             <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
@@ -82,8 +50,24 @@
         </item>
         
         <item>
+            <title><![CDATA[Google Play Integrity locks out alternative operating systems]]></title>
+            <description><![CDATA[813 points | <a href=https://news.ycombinator.com/item?id=50770970 target=_blank>432 comments</a>]]></description>
+            <pubDate>2026-12-05T06:44:19Z</pubDate>
+            <guid isPermaLink="false">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</guid>
+            <link>https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</link>
+            
+            
+            
+            <author><![CDATA[DeepLogin]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
             <title><![CDATA[California to require businesses to provide customers with human support]]></title>
-            <description><![CDATA[612 points | <a href=https://news.ycombinator.com/item?id=50771319 target=_blank>358 comments</a>]]></description>
+            <description><![CDATA[647 points | <a href=https://news.ycombinator.com/item?id=50771319 target=_blank>379 comments</a>]]></description>
             <pubDate>2026-12-05T08:00:58Z</pubDate>
             <guid isPermaLink="false">https://calmatters.digitaldemocracy.org/bills/b-29278</guid>
             <link>https://calmatters.digitaldemocracy.org/bills/b-29278</link>
@@ -98,24 +82,8 @@
         </item>
         
         <item>
-            <title><![CDATA[I just heard from a reliable source that ECC P-256 was broken]]></title>
-            <description><![CDATA[499 points | <a href=https://news.ycombinator.com/item?id=50767100 target=_blank>225 comments</a>]]></description>
-            <pubDate>2026-12-04T21:25:29Z</pubDate>
-            <guid isPermaLink="false">https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</guid>
-            <link>https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</link>
-            
-            
-            
-            <author><![CDATA[arto]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
             <title><![CDATA[OpenSSH: "switch default key type generated to ECDSA NISTP384"]]></title>
-            <description><![CDATA[474 points | <a href=https://news.ycombinator.com/item?id=50772977 target=_blank>243 comments</a>]]></description>
+            <description><![CDATA[561 points | <a href=https://news.ycombinator.com/item?id=50772977 target=_blank>286 comments</a>]]></description>
             <pubDate>2026-12-05T12:51:07Z</pubDate>
             <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</guid>
             <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
@@ -130,24 +98,8 @@
         </item>
         
         <item>
-            <title><![CDATA[How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519]]></title>
-            <description><![CDATA[341 points | <a href=https://news.ycombinator.com/item?id=50767789 target=_blank>117 comments</a>]]></description>
-            <pubDate>2026-12-04T22:28:51Z</pubDate>
-            <guid isPermaLink="false">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</guid>
-            <link>https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</link>
-            
-            
-            
-            <author><![CDATA[lumpa]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
             <title><![CDATA[FreeHand]]></title>
-            <description><![CDATA[338 points | <a href=https://news.ycombinator.com/item?id=50770612 target=_blank>159 comments</a>]]></description>
+            <description><![CDATA[393 points | <a href=https://news.ycombinator.com/item?id=50770612 target=_blank>184 comments</a>]]></description>
             <pubDate>2026-12-05T05:29:40Z</pubDate>
             <guid isPermaLink="false">https://microsoft.github.io/FreeHand/</guid>
             <link>https://microsoft.github.io/FreeHand/</link>
@@ -162,15 +114,47 @@
         </item>
         
         <item>
-            <title><![CDATA[Make Me a Million-Bench: a benchmark where AIs build companies in the real world]]></title>
-            <description><![CDATA[259 points | <a href=https://news.ycombinator.com/item?id=50769052 target=_blank>181 comments</a>]]></description>
-            <pubDate>2026-12-05T01:02:50Z</pubDate>
-            <guid isPermaLink="false">https://andonlabs.com/evals/mmm-bench</guid>
-            <link>https://andonlabs.com/evals/mmm-bench</link>
+            <title><![CDATA[Mistral Vibe: The coding agent for chonky codebases]]></title>
+            <description><![CDATA[340 points | <a href=https://news.ycombinator.com/item?id=50774578 target=_blank>119 comments</a>]]></description>
+            <pubDate>2026-12-05T15:38:36Z</pubDate>
+            <guid isPermaLink="false">https://mistral.ai/products/vibe/</guid>
+            <link>https://mistral.ai/products/vibe/</link>
             
             
             
-            <author><![CDATA[lukaspetersson]]></author>
+            <author><![CDATA[doener]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Anthropic is not living up to its ideals]]></title>
+            <description><![CDATA[302 points | <a href=https://news.ycombinator.com/item?id=50777628 target=_blank>198 comments</a>]]></description>
+            <pubDate>2026-12-05T20:43:01Z</pubDate>
+            <guid isPermaLink="false">https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</guid>
+            <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
+            
+            
+            
+            <author><![CDATA[eatitraw]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[RSS Still Works]]></title>
+            <description><![CDATA[259 points | <a href=https://news.ycombinator.com/item?id=50778105 target=_blank>89 comments</a>]]></description>
+            <pubDate>2026-12-05T21:37:19Z</pubDate>
+            <guid isPermaLink="false">https://toolbox.rss.here.now/</guid>
+            <link>https://toolbox.rss.here.now/</link>
+            
+            
+            
+            <author><![CDATA[DeepLogin]]></author>
             
                 
             
@@ -179,7 +163,7 @@
         
         <item>
             <title><![CDATA[OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]]]></title>
-            <description><![CDATA[251 points | <a href=https://news.ycombinator.com/item?id=50769342 target=_blank>155 comments</a>]]></description>
+            <description><![CDATA[253 points | <a href=https://news.ycombinator.com/item?id=50769342 target=_blank>157 comments</a>]]></description>
             <pubDate>2026-12-05T01:56:13Z</pubDate>
             <guid isPermaLink="false">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</guid>
             <link>https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</link>
@@ -195,7 +179,7 @@
         
         <item>
             <title><![CDATA[BetterSPICE is a free SPICE circuit simulator]]></title>
-            <description><![CDATA[238 points | <a href=https://news.ycombinator.com/item?id=50770393 target=_blank>90 comments</a>]]></description>
+            <description><![CDATA[243 points | <a href=https://news.ycombinator.com/item?id=50770393 target=_blank>97 comments</a>]]></description>
             <pubDate>2026-12-05T04:52:49Z</pubDate>
             <guid isPermaLink="false">https://bspicesim.com/</guid>
             <link>https://bspicesim.com/</link>
@@ -203,6 +187,22 @@
             
             
             <author><![CDATA[zdw]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Why not rewrite ESLint in Rust?]]></title>
+            <description><![CDATA[240 points | <a href=https://news.ycombinator.com/item?id=50773224 target=_blank>218 comments</a>]]></description>
+            <pubDate>2026-12-05T13:19:55Z</pubDate>
+            <guid isPermaLink="false">https://github.com/eslint/eslint/discussions/21626</guid>
+            <link>https://github.com/eslint/eslint/discussions/21626</link>
+            
+            
+            
+            <author><![CDATA[ksec]]></author>
             
                 
             
