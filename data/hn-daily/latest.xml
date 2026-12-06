@@ -18,79 +18,15 @@
         <ttl></ttl>
         
         <item>
-            <title><![CDATA[Your Attention Costs $100k]]></title>
-            <description><![CDATA[1156 points | <a href=https://news.ycombinator.com/item?id=50772169 target=_blank>476 comments</a>]]></description>
-            <pubDate>2026-12-05T10:41:53Z</pubDate>
-            <guid isPermaLink="false">https://tornikeo.com/your-attention-costs-100k/</guid>
-            <link>https://tornikeo.com/your-attention-costs-100k/</link>
+            <title><![CDATA[Making Open-Source Models Reliable Research Assistants for Mathematicians]]></title>
+            <description><![CDATA[523 points | <a href=https://news.ycombinator.com/item?id=50784883 target=_blank>170 comments</a>]]></description>
+            <pubDate>2026-12-06T16:04:41Z</pubDate>
+            <guid isPermaLink="false">https://hy.tencent.ai/research/hymath?langVersion=en</guid>
+            <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
             
             
             
-            <author><![CDATA[tornikeo]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Joint statement from Anthropic and OpenAI on recent advances in cryptography]]></title>
-            <description><![CDATA[1118 points | <a href=https://news.ycombinator.com/item?id=50775641 target=_blank>748 comments</a>]]></description>
-            <pubDate>2026-12-05T17:22:31Z</pubDate>
-            <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
-            <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-            
-            
-            
-            <author><![CDATA[aghuang]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[OpenSSH: "switch default key type generated to ECDSA NISTP384"]]></title>
-            <description><![CDATA[606 points | <a href=https://news.ycombinator.com/item?id=50772977 target=_blank>306 comments</a>]]></description>
-            <pubDate>2026-12-05T12:51:07Z</pubDate>
-            <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</guid>
-            <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
-            
-            
-            
-            <author><![CDATA[throw0101d]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Mistral Vibe: The coding agent for chonky codebases]]></title>
-            <description><![CDATA[423 points | <a href=https://news.ycombinator.com/item?id=50774578 target=_blank>145 comments</a>]]></description>
-            <pubDate>2026-12-05T15:38:36Z</pubDate>
-            <guid isPermaLink="false">https://mistral.ai/products/vibe/</guid>
-            <link>https://mistral.ai/products/vibe/</link>
-            
-            
-            
-            <author><![CDATA[doener]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Anthropic is not living up to its ideals]]></title>
-            <description><![CDATA[362 points | <a href=https://news.ycombinator.com/item?id=50777628 target=_blank>239 comments</a>]]></description>
-            <pubDate>2026-12-05T20:43:01Z</pubDate>
-            <guid isPermaLink="false">https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</guid>
-            <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
-            
-            
-            
-            <author><![CDATA[eatitraw]]></author>
+            <author><![CDATA[iamjs]]></author>
             
                 
             
@@ -99,7 +35,7 @@
         
         <item>
             <title><![CDATA[The bitter lesson for agent memory]]></title>
-            <description><![CDATA[347 points | <a href=https://news.ycombinator.com/item?id=50779419 target=_blank>116 comments</a>]]></description>
+            <description><![CDATA[487 points | <a href=https://news.ycombinator.com/item?id=50779419 target=_blank>150 comments</a>]]></description>
             <pubDate>2026-12-06T00:06:28Z</pubDate>
             <guid isPermaLink="false">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</guid>
             <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
@@ -114,24 +50,8 @@
         </item>
         
         <item>
-            <title><![CDATA[Yes, P-256 is probably cooked]]></title>
-            <description><![CDATA[333 points | <a href=https://news.ycombinator.com/item?id=50775795 target=_blank>175 comments</a>]]></description>
-            <pubDate>2026-12-05T17:37:21Z</pubDate>
-            <guid isPermaLink="false">https://www.int08h.com/post/how-cooked-are-your-keys/</guid>
-            <link>https://www.int08h.com/post/how-cooked-are-your-keys/</link>
-            
-            
-            
-            <author><![CDATA[int08h]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
             <title><![CDATA[OpenBridge, a modern standard for industrial UIs]]></title>
-            <description><![CDATA[324 points | <a href=https://news.ycombinator.com/item?id=50778049 target=_blank>70 comments</a>]]></description>
+            <description><![CDATA[455 points | <a href=https://news.ycombinator.com/item?id=50778049 target=_blank>103 comments</a>]]></description>
             <pubDate>2026-12-05T21:31:51Z</pubDate>
             <guid isPermaLink="false">https://www.openbridge.no</guid>
             <link>https://www.openbridge.no</link>
@@ -146,24 +66,8 @@
         </item>
         
         <item>
-            <title><![CDATA[RSS Still Works]]></title>
-            <description><![CDATA[314 points | <a href=https://news.ycombinator.com/item?id=50778105 target=_blank>112 comments</a>]]></description>
-            <pubDate>2026-12-05T21:37:19Z</pubDate>
-            <guid isPermaLink="false">https://toolbox.rss.here.now/</guid>
-            <link>https://toolbox.rss.here.now/</link>
-            
-            
-            
-            <author><![CDATA[DeepLogin]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
             <title><![CDATA[The need for at least a third mobile OS option]]></title>
-            <description><![CDATA[288 points | <a href=https://news.ycombinator.com/item?id=50776982 target=_blank>215 comments</a>]]></description>
+            <description><![CDATA[407 points | <a href=https://news.ycombinator.com/item?id=50776982 target=_blank>346 comments</a>]]></description>
             <pubDate>2026-12-05T19:30:07Z</pubDate>
             <guid isPermaLink="false">https://blog.ovalerio.net/archives/3359</guid>
             <link>https://blog.ovalerio.net/archives/3359</link>
@@ -178,15 +82,15 @@
         </item>
         
         <item>
-            <title><![CDATA[Why not rewrite ESLint in Rust?]]></title>
-            <description><![CDATA[256 points | <a href=https://news.ycombinator.com/item?id=50773224 target=_blank>235 comments</a>]]></description>
-            <pubDate>2026-12-05T13:19:55Z</pubDate>
-            <guid isPermaLink="false">https://github.com/eslint/eslint/discussions/21626</guid>
-            <link>https://github.com/eslint/eslint/discussions/21626</link>
+            <title><![CDATA[LLM UI Smells and How to Avoid Them]]></title>
+            <description><![CDATA[392 points | <a href=https://news.ycombinator.com/item?id=50783703 target=_blank>174 comments</a>]]></description>
+            <pubDate>2026-12-06T13:36:11Z</pubDate>
+            <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
+            <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
             
             
             
-            <author><![CDATA[ksec]]></author>
+            <author><![CDATA[supermatt]]></author>
             
                 
             
@@ -194,15 +98,111 @@
         </item>
         
         <item>
-            <title><![CDATA[Website where an animated cat generates your password]]></title>
-            <description><![CDATA[254 points | <a href=https://news.ycombinator.com/item?id=50773516 target=_blank>76 comments</a>]]></description>
-            <pubDate>2026-12-05T13:49:49Z</pubDate>
-            <guid isPermaLink="false">https://www.catpassword.com</guid>
-            <link>https://www.catpassword.com</link>
+            <title><![CDATA[Anthropic is not living up to its ideals]]></title>
+            <description><![CDATA[390 points | <a href=https://news.ycombinator.com/item?id=50777628 target=_blank>271 comments</a>]]></description>
+            <pubDate>2026-12-05T20:43:01Z</pubDate>
+            <guid isPermaLink="false">https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</guid>
+            <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
             
             
             
-            <author><![CDATA[thunderbong]]></author>
+            <author><![CDATA[eatitraw]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Local models are good enough now]]></title>
+            <description><![CDATA[383 points | <a href=https://news.ycombinator.com/item?id=50783316 target=_blank>325 comments</a>]]></description>
+            <pubDate>2026-12-06T12:32:50Z</pubDate>
+            <guid isPermaLink="false">https://www.potluria.com/blog/local-models-are-good-enough-now</guid>
+            <link>https://www.potluria.com/blog/local-models-are-good-enough-now</link>
+            
+            
+            
+            <author><![CDATA[potluri]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[MAI Transcribe 2.5: The new frontier of speech recognition]]></title>
+            <description><![CDATA[374 points | <a href=https://news.ycombinator.com/item?id=50780836 target=_blank>117 comments</a>]]></description>
+            <pubDate>2026-12-06T04:03:56Z</pubDate>
+            <guid isPermaLink="false">https://microsoft.ai/news/mai-transcribe-2-5/</guid>
+            <link>https://microsoft.ai/news/mai-transcribe-2-5/</link>
+            
+            
+            
+            <author><![CDATA[gmays]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[OpenSSH adds support for composite ML-DSA 87 / ECDSA p384]]></title>
+            <description><![CDATA[358 points | <a href=https://news.ycombinator.com/item?id=50781297 target=_blank>112 comments</a>]]></description>
+            <pubDate>2026-12-06T05:37:18Z</pubDate>
+            <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</guid>
+            <link>https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</link>
+            
+            
+            
+            <author><![CDATA[weeha]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[RSS Still Works]]></title>
+            <description><![CDATA[334 points | <a href=https://news.ycombinator.com/item?id=50778105 target=_blank>121 comments</a>]]></description>
+            <pubDate>2026-12-05T21:37:19Z</pubDate>
+            <guid isPermaLink="false">https://toolbox.rss.here.now/</guid>
+            <link>https://toolbox.rss.here.now/</link>
+            
+            
+            
+            <author><![CDATA[DeepLogin]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[I gave Claude a $100 drone and some instructions]]></title>
+            <description><![CDATA[307 points | <a href=https://news.ycombinator.com/item?id=50778976 target=_blank>116 comments</a>]]></description>
+            <pubDate>2026-12-05T23:13:03Z</pubDate>
+            <guid isPermaLink="false">https://oleksgorpynich.com/blog/claude-drone</guid>
+            <link>https://oleksgorpynich.com/blog/claude-drone</link>
+            
+            
+            
+            <author><![CDATA[oleksg]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Gaia unveils two-billion-star map of our galaxy and beyond]]></title>
+            <description><![CDATA[297 points | <a href=https://news.ycombinator.com/item?id=50780204 target=_blank>107 comments</a>]]></description>
+            <pubDate>2026-12-06T02:14:12Z</pubDate>
+            <guid isPermaLink="false">https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</guid>
+            <link>https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</link>
+            
+            
+            
+            <author><![CDATA[rexbee]]></author>
             
                 
             
