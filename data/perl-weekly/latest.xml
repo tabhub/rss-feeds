@@ -3,7 +3,7 @@
 
 >
     <channel>
-        <title><![CDATA[Perl Weekly #801]]></title>
+        <title><![CDATA[Perl Weekly #802]]></title>
         <link>https://github.com/tabhub/rss-feeds</link>
         <atom:link href="" rel="self" type="application/rss+xml" />
         <description><![CDATA[Hand-picked news and articles about Perl - Made with love by TabHub(https://tabhub.github.io)]]></description>
@@ -18,31 +18,15 @@
         <ttl></ttl>
         
         <item>
-            <title><![CDATA[ANNOUNCE Perl.Wiki V 1.58, Mojo.Wiki 1.28]]></title>
-            <description><![CDATA[ANNOUNCE Perl.Wiki V 1.58, Mojo.Wiki 1.28]]></description>
-            <pubDate>2026.11.28</pubDate>
-            <guid isPermaLink="false">https://blogs.perl.org/users/ron_savage/2026/11/announce-perlwiki-v-158-mojowiki-128.html</guid>
-            <link>https://blogs.perl.org/users/ron_savage/2026/11/announce-perlwiki-v-158-mojowiki-128.html</link>
+            <title><![CDATA[Cosmoshop supports the German Perl Workshop 2027]]></title>
+            <description><![CDATA[Max Maischein writes to say that CosmoShop, a long-standing B2B e-commerce system developed in Perl since 1997, will be the main sponsor of German Perl Workshop 2027. A short, optimistic community update showing continued commercial sponsorship of the event.]]></description>
+            <pubDate>2026.12.03</pubDate>
+            <guid isPermaLink="false">https://blogs.perl.org/users/max_maischein/2026/12/cosmoshop-supports-the-german-perl-workshop-2027.html</guid>
+            <link>https://blogs.perl.org/users/max_maischein/2026/12/cosmoshop-supports-the-german-perl-workshop-2027.html</link>
             
             
             
-            <author><![CDATA[ron_savage]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Faster edit distance - Text::EditDistance::DamerauLevenshtein]]></title>
-            <description><![CDATA[The Damerau-Levenshtein edit distance between two strings is the minimum number of operations required to transform one string into the other.]]></description>
-            <pubDate>2026.11.27</pubDate>
-            <guid isPermaLink="false">https://blogs.perl.org/users/mauke/2026/11/faster-edit-distance---texteditdistancedameraulevenshtein.html</guid>
-            <link>https://blogs.perl.org/users/mauke/2026/11/faster-edit-distance---texteditdistancedameraulevenshtein.html</link>
-            
-            
-            
-            <author><![CDATA[lukas_mai]]></author>
+            <author><![CDATA[max_maischein]]></author>
             
                 
             
@@ -50,15 +34,159 @@
         </item>
         
         <item>
-            <title><![CDATA[Build a Hijri Months CLI in Perl 5 with Only Core Modules (HTTP::Tiny + JSON::PP, 24h Cache, 9 Languages)]]></title>
-            <description><![CDATA[A tiny command-line tool that lists the Islamic (Hijri) months with their Arabic names, number of days and a short note in your language, using the Hijri Calendar API from QuraniAPI]]></description>
-            <pubDate>2026.11.27</pubDate>
-            <guid isPermaLink="false">https://dev.to/sunnahsource/build-a-hijri-months-cli-in-perl-5-with-only-core-modules-httptiny-jsonpp-24h-cache-9-k42</guid>
-            <link>https://dev.to/sunnahsource/build-a-hijri-months-cli-in-perl-5-with-only-core-modules-httptiny-jsonpp-24h-cache-9-k42</link>
+            <title><![CDATA[I invited Larry Wall to YAPC]]></title>
+            <description><![CDATA[Must read post by Makoto-san. He has done great service to the Perl community by bringing Larry Wall to <strong>YAPC::Tokyo 2026</strong>.]]></description>
+            <pubDate>2026.12.05</pubDate>
+            <guid isPermaLink="false">https://blogs.perl.org/users/makoto_nozaki/2026/12/larry-wallyapc.html</guid>
+            <link>https://blogs.perl.org/users/makoto_nozaki/2026/12/larry-wallyapc.html</link>
             
             
             
-            <author><![CDATA[PerlWeekly]]></author>
+            <author><![CDATA[makoto_nozaki]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[pperlbrew - When shall we three meet again?]]></title>
+            <description><![CDATA[PetaMem has launched pperlbrew, a fork of perlbrew which enables parallel execution of perl, PetaPerl and PerlOnJava (jperl) by managing the coexistence and running scripts across them. The pperlbrew is self bootstrapped on a Perl-free Linux with an appropriately verified minimum pperl, but has some preliminary constraints around ARM64/RISC-V, JDK versions, and coexistence with perlbrew.]]></description>
+            <pubDate>2026.12.05</pubDate>
+            <guid isPermaLink="false">https://blogs.perl.org/users/petamem/2026/12/pperlbrew---when-shall-we-three-meet-again.html</guid>
+            <link>https://blogs.perl.org/users/petamem/2026/12/pperlbrew---when-shall-we-three-meet-again.html</link>
+            
+            
+            
+            <author><![CDATA[petamem]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[NetAddr::IP 4.080_10: another trial, please smoke test]]></title>
+            <description><![CDATA[Dean calls for smoke testing with NetAddr::IP 4.080_10, and this will improve input validation, unify the behavior and error reporting between XS and pure Perl, keep taint in the pure Perl functions, and reject inputs that were previously accepted as valid or ambiguous.]]></description>
+            <pubDate>2026.11.30</pubDate>
+            <guid isPermaLink="false">https://blogs.perl.org/users/dean/2026/11/netaddrip-4080-10-another-trial-please-smoke-test.html</guid>
+            <link>https://blogs.perl.org/users/dean/2026/11/netaddrip-4080-10-another-trial-please-smoke-test.html</link>
+            
+            
+            
+            <author><![CDATA[dean_hamstead]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Synthetic monitoring in 50 lines of Perl]]></title>
+            <description><![CDATA[A compact, and lightweight Perl probe using IO::Socket is able to chain requests to all levels of the multi-tier service stack and stamp a token on the end to validate a complete health check of the whole stack. This offers a clear and concise example of synthetic monitoring which shows what happens in this process without the need for a lot of tooling.]]></description>
+            <pubDate>2026.12.03</pubDate>
+            <guid isPermaLink="false">https://medium.com/@fabietto/synthetic-monitoring-in-50-lines-of-perl-d89c123ce416</guid>
+            <link>https://medium.com/@fabietto/synthetic-monitoring-in-50-lines-of-perl-d89c123ce416</link>
+            
+            
+            
+            <author><![CDATA[fabio_temporiti]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Email Address Formatting Can Add a Recipient You Did Not Choose ]]></title>
+            <description><![CDATA[Addresses the vulnerability CVE-2026-120362 in Perl's Email::Address::XS (until version 1.06). The exploit involves the =? sequence appearing in a user-controlled display name leading to the insertion of an additional recipient during formatting of headers. A brief but useful note regarding security with clear advice about upgrading and verifying the integrity of the application.]]></description>
+            <pubDate>2026.12.01</pubDate>
+            <guid isPermaLink="false">https://dev.to/bianliang/email-address-formatting-can-add-a-recipient-you-did-not-choose-73p</guid>
+            <link>https://dev.to/bianliang/email-address-formatting-can-add-a-recipient-you-did-not-choose-73p</link>
+            
+            
+            
+            <author><![CDATA[yutianle]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[PAGI::FastAPI's to_app Builder Can Bypass Registered Middleware ]]></title>
+            <description><![CDATA[Highlights CVE-2026-130488 in the Perl PAGI::FastAPI module versions 1.0.0 before 1.4.0, which allows the to_app method to bypass middleware. A good, solid, practical advisory with steps around upgrades to version 1.4.0, worker reboots, and end-to-end middleware tests.]]></description>
+            <pubDate>2026.12.01</pubDate>
+            <guid isPermaLink="false">https://dev.to/stark_zhuang_df5076f35c68/pagifastapis-toapp-builder-can-bypass-registered-middleware-31a2</guid>
+            <link>https://dev.to/stark_zhuang_df5076f35c68/pagifastapis-toapp-builder-can-bypass-registered-middleware-31a2</link>
+            
+            
+            
+            <author><![CDATA[starkman]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[FindBin::libs Makes the Working Directory Part of the Trust Boundary ]]></title>
+            <description><![CDATA[Looks at the CVE-2026-120359 (the addition of the current directory to the $LD_LIBRARY_PATH when using ld_lib) and CVE-2026-120361 (the use of script directory names in string eval), which were resolved in version 5.4.0 of FindBin::libs. A useful, clear, and pointed reminder about the need to keep systems updated and, more importantly, about the potential risk of trusting untrusted working directories and their associated paths in an environment.]]></description>
+            <pubDate>2026.12.01</pubDate>
+            <guid isPermaLink="false">https://dev.to/sorrelthorncroft/findbinlibs-makes-the-working-directory-part-of-the-trust-boundary-1aon</guid>
+            <link>https://dev.to/sorrelthorncroft/findbinlibs-makes-the-working-directory-part-of-the-trust-boundary-1aon</link>
+            
+            
+            
+            <author><![CDATA[sorrel_thorncroft]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Perl Web Endpoints Need Separate Runtime and Dependency Evidence]]></title>
+            <description><![CDATA[Explains why search efforts looking for Perl, PSGI, or FindBin::libs via HTTP banners and response bodies don't conclusively show a vulnerable instance of CVE-2026-120359 and CVE-2026-120361 (before FindBin::libs and FindBin::Bin were updated to 5.4.0). A helpful asset discovery guide recommending code/jobs scans, 5.4.0 version upgrades, and hardened launch-directories for all scripts.]]></description>
+            <pubDate>2026.12.01</pubDate>
+            <guid isPermaLink="false">https://dev.to/facilishz/perl-web-endpoints-need-separate-runtime-and-dependency-evidence-4p81</guid>
+            <link>https://dev.to/facilishz/perl-web-endpoints-need-separate-runtime-and-dependency-evidence-4p81</link>
+            
+            
+            
+            <author><![CDATA[facilishz]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Picture::Lock: a key made of pictures and clicks]]></title>
+            <description><![CDATA[Introduces Picture::Lock, a CPAN module and piclock CLI that derives encryption keys from clicks made on up to eight images, and provides tolerance for clicks with a large radius. An informative and well-explained writeup showing off terminal clicking, password-style confirmation, and a discussion about considerations when incorporating images into the archive.]]></description>
+            <pubDate>2026.12.06</pubDate>
+            <guid isPermaLink="false">https://lnation.org/blog/picture-lock-a-key-made-of-pictures-and-clicks</guid>
+            <link>https://lnation.org/blog/picture-lock-a-key-made-of-pictures-and-clicks</link>
+            
+            
+            
+            <author><![CDATA[robert_acock]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[2026.48 First Mutsu]]></title>
+            <description><![CDATA[2026.48 First Mutsu]]></description>
+            <pubDate>2026.11.30</pubDate>
+            <guid isPermaLink="false">https://rakuweekly.blog/2026/11/30/2026-48-first-mutsu/</guid>
+            <link>https://rakuweekly.blog/2026/11/30/2026-48-first-mutsu/</link>
+            
+            
+            
+            <author><![CDATA[liztormato]]></author>
             
                 
             
@@ -67,8 +195,8 @@
         
         <item>
             <title><![CDATA[NICEPERL's lists]]></title>
-            <description><![CDATA[<a href="https://niceperl.blogspot.com/2026/11/dcxxviii-18-great-cpan-modules-released.html">Great CPAN modules released last week</a>.]]></description>
-            <pubDate>2026.11.28</pubDate>
+            <description><![CDATA[<a href="https://niceperl.blogspot.com/2026/12/dcxxix-21-great-cpan-modules-released.html">Great CPAN modules released last week</a>.]]></description>
+            <pubDate>2026.12.05</pubDate>
             <guid isPermaLink="false">http://niceperl.blogspot.com/</guid>
             <link>http://niceperl.blogspot.com/</link>
             
@@ -82,15 +210,15 @@
         </item>
         
         <item>
-            <title><![CDATA[Breaking CPAN: Inside the PAUSE RCE]]></title>
-            <description><![CDATA[December 3, 2026]]></description>
+            <title><![CDATA[Using LLMs as coding agents - Using Coding Assistants with Perl]]></title>
+            <description><![CDATA[Max gave an excellent introduction. <a href="https://perlmaven.com/using-llms-as-coding-agents">notes and links</a> of this event. <a href="https://live.code-maven.com/">Future events</a>.]]></description>
+            <pubDate>2026.12.06</pubDate>
+            <guid isPermaLink="false">https://www.youtube.com/watch?v=kfgVp29w7Zg</guid>
+            <link>https://www.youtube.com/watch?v=kfgVp29w7Zg</link>
             
-            <guid isPermaLink="false">https://luma.com/8h4kzkwo</guid>
-            <link>https://luma.com/8h4kzkwo</link>
             
             
-            
-            <author><![CDATA[PerlWeekly]]></author>
+            <author><![CDATA[max_maischein]]></author>
             
                 
             
@@ -98,11 +226,43 @@
         </item>
         
         <item>
-            <title><![CDATA[Using LLMs as coding agents by Maximilian Maischein aka Corion]]></title>
-            <description><![CDATA[December 6, 2026]]></description>
+            <title><![CDATA[Perl Maven on Telegram]]></title>
+            <description><![CDATA[If you use Telegram, this is an excellen time to join us there]]></description>
+            <pubDate>2026.12.07</pubDate>
+            <guid isPermaLink="false">https://t.me/PerlMaven</guid>
+            <link>https://t.me/PerlMaven</link>
             
-            <guid isPermaLink="false">https://luma.com/is9ow917</guid>
-            <link>https://luma.com/is9ow917</link>
+            
+            
+            <author><![CDATA[gabor_szabo]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Code Maven on Discord]]></title>
+            <description><![CDATA[If you use Discord, this is the place to discuss the presentations we had on Code Maven and to plan for new events. Join us!]]></description>
+            <pubDate>2026.12.07</pubDate>
+            <guid isPermaLink="false">https://discord.gg/scZzvM5B7</guid>
+            <link>https://discord.gg/scZzvM5B7</link>
+            
+            
+            
+            <author><![CDATA[gabor_szabo]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Frankfurt PM Sozial Meeting]]></title>
+            <description><![CDATA[December 7, 2026 - Rumi's, Frankenallee 90, 60326 Frankfurt am Main-Innenstadt I, Deutschland]]></description>
+            
+            <guid isPermaLink="false">http://frankfurt.pm</guid>
+            <link>http://frankfurt.pm</link>
             
             
             
