@@ -18,56 +18,8 @@
         <ttl></ttl>
         
         <item>
-            <title><![CDATA[Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>]]></title>
-            <description><![CDATA[686 points | <a href=https://news.ycombinator.com/item?id=50790743 target=_blank>152 comments</a>]]></description>
-            <pubDate>2026-12-07T03:41:28Z</pubDate>
-            <guid isPermaLink="false">https://chetaslua.github.io/pelican-ride/</guid>
-            <link>https://chetaslua.github.io/pelican-ride/</link>
-            
-            
-            
-            <author><![CDATA[FiderHi]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Materia-UI: A Final Fantasy VII UI component library]]></title>
-            <description><![CDATA[685 points | <a href=https://news.ycombinator.com/item?id=50795676 target=_blank>138 comments</a>]]></description>
-            <pubDate>2026-12-07T14:32:15Z</pubDate>
-            <guid isPermaLink="false">https://www.materia-ui.com/</guid>
-            <link>https://www.materia-ui.com/</link>
-            
-            
-            
-            <author><![CDATA[harmoni-pet]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Claude now burns your own tokens preparing bug reports for Anthropic]]></title>
-            <description><![CDATA[571 points | <a href=https://news.ycombinator.com/item?id=50788769 target=_blank>162 comments</a>]]></description>
-            <pubDate>2026-12-06T22:53:09Z</pubDate>
-            <guid isPermaLink="false">https://twitter.com/game00dev/status/2129709935953076495</guid>
-            <link>https://twitter.com/game00dev/status/2129709935953076495</link>
-            
-            
-            
-            <author><![CDATA[bennydog224]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
             <title><![CDATA[Thank You HN: Six Years of Mathematics]]></title>
-            <description><![CDATA[529 points | <a href=https://news.ycombinator.com/item?id=50798828 target=_blank>72 comments</a>]]></description>
+            <description><![CDATA[929 points | <a href=https://news.ycombinator.com/item?id=50798828 target=_blank>106 comments</a>]]></description>
             <pubDate>2026-12-07T18:46:09Z</pubDate>
             <guid isPermaLink="false">https://news.ycombinator.com/item?id=50798828</guid>
             <link>https://news.ycombinator.com/item?id=50798828</link>
@@ -82,8 +34,72 @@
         </item>
         
         <item>
+            <title><![CDATA[Materia-UI: A Final Fantasy VII UI component library]]></title>
+            <description><![CDATA[735 points | <a href=https://news.ycombinator.com/item?id=50795676 target=_blank>153 comments</a>]]></description>
+            <pubDate>2026-12-07T14:32:15Z</pubDate>
+            <guid isPermaLink="false">https://www.materia-ui.com/</guid>
+            <link>https://www.materia-ui.com/</link>
+            
+            
+            
+            <author><![CDATA[harmoni-pet]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Ask HN: Is learning a waste of time?]]></title>
+            <description><![CDATA[637 points | <a href=https://news.ycombinator.com/item?id=50797973 target=_blank>545 comments</a>]]></description>
+            <pubDate>2026-12-07T17:37:36Z</pubDate>
+            <guid isPermaLink="false">https://news.ycombinator.com/item?id=50797973</guid>
+            <link>https://news.ycombinator.com/item?id=50797973</link>
+            
+            
+            
+            <author><![CDATA[dylanhouli]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Unprivileged users can hijack TCP ports on Linux kernels since 4.11]]></title>
+            <description><![CDATA[580 points | <a href=https://news.ycombinator.com/item?id=50800677 target=_blank>136 comments</a>]]></description>
+            <pubDate>2026-12-07T21:06:26Z</pubDate>
+            <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/07/3</guid>
+            <link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
+            
+            
+            
+            <author><![CDATA[acossta]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[So all software is free as in money now?]]></title>
+            <description><![CDATA[559 points | <a href=https://news.ycombinator.com/item?id=50792816 target=_blank>440 comments</a>]]></description>
+            <pubDate>2026-12-07T08:43:46Z</pubDate>
+            <guid isPermaLink="false">https://matduggan.com/so-all-software-is-free-as-in-money-now/</guid>
+            <link>https://matduggan.com/so-all-software-is-free-as-in-money-now/</link>
+            
+            
+            
+            <author><![CDATA[self]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
             <title><![CDATA[Critical Vulnerability Chain in TeamViewer Clients]]></title>
-            <description><![CDATA[507 points | <a href=https://news.ycombinator.com/item?id=50793983 target=_blank>138 comments</a>]]></description>
+            <description><![CDATA[550 points | <a href=https://news.ycombinator.com/item?id=50793983 target=_blank>148 comments</a>]]></description>
             <pubDate>2026-12-07T11:35:17Z</pubDate>
             <guid isPermaLink="false">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</guid>
             <link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
@@ -99,7 +115,7 @@
         
         <item>
             <title><![CDATA[Ask HN: Were you notified by DoorDash about its 274M-account data breach?]]></title>
-            <description><![CDATA[501 points | <a href=https://news.ycombinator.com/item?id=50795410 target=_blank>150 comments</a>]]></description>
+            <description><![CDATA[549 points | <a href=https://news.ycombinator.com/item?id=50795410 target=_blank>163 comments</a>]]></description>
             <pubDate>2026-12-07T14:06:55Z</pubDate>
             <guid isPermaLink="false">https://news.ycombinator.com/item?id=50795410</guid>
             <link>https://news.ycombinator.com/item?id=50795410</link>
@@ -114,56 +130,8 @@
         </item>
         
         <item>
-            <title><![CDATA[Anonymous Lean proof of resolution of singularities]]></title>
-            <description><![CDATA[484 points | <a href=https://news.ycombinator.com/item?id=50790089 target=_blank>335 comments</a>]]></description>
-            <pubDate>2026-12-07T01:58:58Z</pubDate>
-            <guid isPermaLink="false">https://www.math.ias.edu/~bhatt/resolutions/index.html</guid>
-            <link>https://www.math.ias.edu/~bhatt/resolutions/index.html</link>
-            
-            
-            
-            <author><![CDATA[fireflysentinel]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[No Internet, No Problem: LoRa for an Off-Grid Alpine Hut]]></title>
-            <description><![CDATA[479 points | <a href=https://news.ycombinator.com/item?id=50793627 target=_blank>165 comments</a>]]></description>
-            <pubDate>2026-12-07T10:46:20Z</pubDate>
-            <guid isPermaLink="false">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</guid>
-            <link>https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</link>
-            
-            
-            
-            <author><![CDATA[quintussss]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[So all software is free as in money now?]]></title>
-            <description><![CDATA[457 points | <a href=https://news.ycombinator.com/item?id=50792816 target=_blank>380 comments</a>]]></description>
-            <pubDate>2026-12-07T08:43:46Z</pubDate>
-            <guid isPermaLink="false">https://matduggan.com/so-all-software-is-free-as-in-money-now/</guid>
-            <link>https://matduggan.com/so-all-software-is-free-as-in-money-now/</link>
-            
-            
-            
-            <author><![CDATA[self]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
             <title><![CDATA[They are vibecoding in the field]]></title>
-            <description><![CDATA[379 points | <a href=https://news.ycombinator.com/item?id=50797510 target=_blank>239 comments</a>]]></description>
+            <description><![CDATA[546 points | <a href=https://news.ycombinator.com/item?id=50797510 target=_blank>301 comments</a>]]></description>
             <pubDate>2026-12-07T17:00:54Z</pubDate>
             <guid isPermaLink="false">https://fig.blue/posts/they-are-vibecoding-in-the-field/</guid>
             <link>https://fig.blue/posts/they-are-vibecoding-in-the-field/</link>
@@ -178,8 +146,24 @@
         </item>
         
         <item>
+            <title><![CDATA[No Internet, No Problem: LoRa for an Off-Grid Alpine Hut]]></title>
+            <description><![CDATA[543 points | <a href=https://news.ycombinator.com/item?id=50793627 target=_blank>181 comments</a>]]></description>
+            <pubDate>2026-12-07T10:46:20Z</pubDate>
+            <guid isPermaLink="false">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</guid>
+            <link>https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</link>
+            
+            
+            
+            <author><![CDATA[quintussss]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
             <title><![CDATA[P-256, Workhorse Elliptic Curve, Dies at 29]]></title>
-            <description><![CDATA[318 points | <a href=https://news.ycombinator.com/item?id=50794739 target=_blank>119 comments</a>]]></description>
+            <description><![CDATA[447 points | <a href=https://news.ycombinator.com/item?id=50794739 target=_blank>161 comments</a>]]></description>
             <pubDate>2026-12-07T13:02:00Z</pubDate>
             <guid isPermaLink="false">https://www.int08h.com/post/p-256-obituary/</guid>
             <link>https://www.int08h.com/post/p-256-obituary/</link>
@@ -194,15 +178,31 @@
         </item>
         
         <item>
-            <title><![CDATA[FreeCAD 26.3 released, moving to three releases a year]]></title>
-            <description><![CDATA[316 points | <a href=https://news.ycombinator.com/item?id=50790663 target=_blank>213 comments</a>]]></description>
-            <pubDate>2026-12-07T03:31:52Z</pubDate>
-            <guid isPermaLink="false">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</guid>
-            <link>https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</link>
+            <title><![CDATA[Small acts of kindness matter more than you think (2023)]]></title>
+            <description><![CDATA[356 points | <a href=https://news.ycombinator.com/item?id=50797321 target=_blank>211 comments</a>]]></description>
+            <pubDate>2026-12-07T16:44:34Z</pubDate>
+            <guid isPermaLink="false">https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</guid>
+            <link>https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</link>
             
             
             
-            <author><![CDATA[AlenaSato]]></author>
+            <author><![CDATA[NaOH]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Cohere Transcribe 2: Open-Weight Speech Recognition]]></title>
+            <description><![CDATA[349 points | <a href=https://news.ycombinator.com/item?id=50799662 target=_blank>105 comments</a>]]></description>
+            <pubDate>2026-12-07T19:49:54Z</pubDate>
+            <guid isPermaLink="false">https://cohere.com/blog/transcribe-2</guid>
+            <link>https://cohere.com/blog/transcribe-2</link>
+            
+            
+            
+            <author><![CDATA[handfuloflight]]></author>
             
                 
             
