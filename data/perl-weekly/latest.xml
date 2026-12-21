@@ -3,7 +3,7 @@
 
 >
     <channel>
-        <title><![CDATA[Perl Weekly #803]]></title>
+        <title><![CDATA[Perl Weekly #804]]></title>
         <link>https://github.com/tabhub/rss-feeds</link>
         <atom:link href="" rel="self" type="application/rss+xml" />
         <description><![CDATA[Hand-picked news and articles about Perl - Made with love by TabHub(https://tabhub.github.io)]]></description>
@@ -18,15 +18,15 @@
         <ttl></ttl>
         
         <item>
-            <title><![CDATA[Video::Frames and Video::Kaleidoscope: a video from colours and a seed]]></title>
-            <description><![CDATA[Video::Frames and Video::Kaleidoscope: a video from colours and a seed]]></description>
-            <pubDate>2026.12.13</pubDate>
-            <guid isPermaLink="false">https://lnation.org/blog/video-frames-and-video-kaleidoscope-a-video-from-colours-and-a-seed</guid>
-            <link>https://lnation.org/blog/video-frames-and-video-kaleidoscope-a-video-from-colours-and-a-seed</link>
+            <title><![CDATA[Live streaming the Perl 5.45.6 development release]]></title>
+            <description><![CDATA[Max Maischein presents his December 2023 Twitch live stream where he plans to cut the Perl 5.45.6, which would bookend the year after 5.43.7 (which he cut earlier in the year). It'll be a live walkthrough (again) of the perl5-dev@perl.org release guide with some live chat from Twitch and #p5p and review of the diffs. It will also feature promotion for the German Perl Workshop 2027.]]></description>
+            <pubDate>2026.12.17</pubDate>
+            <guid isPermaLink="false">https://blogs.perl.org/users/max_maischein/2026/12/i-already-did-5437-kicking.html</guid>
+            <link>https://blogs.perl.org/users/max_maischein/2026/12/i-already-did-5437-kicking.html</link>
             
             
             
-            <author><![CDATA[robert_acock]]></author>
+            <author><![CDATA[max_maischein]]></author>
             
                 
             
@@ -34,15 +34,63 @@
         </item>
         
         <item>
-            <title><![CDATA[YARHA: Fixing mod_perl’s Packaging]]></title>
-            <description><![CDATA[YARHA: Fixing mod_perl’s Packaging]]></description>
-            <pubDate>2026.12.10</pubDate>
-            <guid isPermaLink="false">https://blog.tbcdevelopmentgroup.com/2026-12-10-post.html</guid>
-            <link>https://blog.tbcdevelopmentgroup.com/2026-12-10-post.html</link>
+            <title><![CDATA[Archive::Zip 1.69 and 1.70 released, including a security fix]]></title>
+            <description><![CDATA[Archive::Zip versions 1.69 and 1.70, first updates since 2020 which includes six years of fixes and security patch blocking arbitrary writes via absolute/drive member paths for 1.70. Upgrade to 1.70 and watch out for breaking changes: minimum Perl version of 5.10+, improved extraction error messages, output is not byte-identical and kept-open file handles are now kept.]]></description>
+            <pubDate>2026.12.16</pubDate>
+            <guid isPermaLink="false">https://blogs.perl.org/users/phred/2026/12/archivezip-169-and-170-released-including-a-security-fix.html</guid>
+            <link>https://blogs.perl.org/users/phred/2026/12/archivezip-169-and-170-released-including-a-security-fix.html</link>
             
             
             
-            <author><![CDATA[rob_lauer]]></author>
+            <author><![CDATA[phred]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[This week in PSC (245) | 2026-12-14]]></title>
+            <description><![CDATA[Quick, brief update with a more streamlined dist/ and CPAN releases (including possible File::Path migration from cpan/ to dist/), custom parser API errors and error handling, and some cautious interest from the council in using an AI for PR scanning, which seems useful, but there isn't much more decision making.]]></description>
+            <pubDate>2026.12.14</pubDate>
+            <guid isPermaLink="false">https://blogs.perl.org/users/psc/2026/12/this-week-in-psc-245-2026-12-14.html</guid>
+            <link>https://blogs.perl.org/users/psc/2026/12/this-week-in-psc-245-2026-12-14.html</link>
+            
+            
+            
+            <author><![CDATA[PerlWeekly]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Enlightened Transformations for Piddly Humans]]></title>
+            <description><![CDATA[Saif recalls what LPW 2026 had for the "prompt everything" style before moving to his favorite part, the joyous task of hand-coding all 2D sprites along with bounding boxes and motion loops via PDL and GLAM, just like all the other coders. It's a pleasant, relaxed note from a code-savvy hobbyist who helps PDL seem quite appealing even if you have little interest in AI.]]></description>
+            <pubDate>2026.12.20</pubDate>
+            <guid isPermaLink="false">https://blogs.perl.org/users/saif/2026/12/enlightened-transformations-for-piddly-humans.html</guid>
+            <link>https://blogs.perl.org/users/saif/2026/12/enlightened-transformations-for-piddly-humans.html</link>
+            
+            
+            
+            <author><![CDATA[saif_ahmed]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[2026.50 Second Advents]]></title>
+            <description><![CDATA[2026.50 Second Advents]]></description>
+            <pubDate>2026.12.14</pubDate>
+            <guid isPermaLink="false">https://rakuweekly.blog/2026/12/14/2026-50-second-advents/</guid>
+            <link>https://rakuweekly.blog/2026/12/14/2026-50-second-advents/</link>
+            
+            
+            
+            <author><![CDATA[liztormato]]></author>
             
                 
             
@@ -51,8 +99,8 @@
         
         <item>
             <title><![CDATA[NICEPERL's lists]]></title>
-            <description><![CDATA[<a href="https://niceperl.blogspot.com/2026/12/dcxxx-30-great-cpan-modules-released.html">Great CPAN modules released last week</a>.]]></description>
-            <pubDate>2026.12.12</pubDate>
+            <description><![CDATA[<a href="https://niceperl.blogspot.com/2026/12/dcxxxi-32-great-cpan-modules-released.html">Great CPAN modules released last week</a>.]]></description>
+            <pubDate>2026.12.19</pubDate>
             <guid isPermaLink="false">http://niceperl.blogspot.com/</guid>
             <link>http://niceperl.blogspot.com/</link>
             
@@ -66,15 +114,15 @@
         </item>
         
         <item>
-            <title><![CDATA[Boston PM: JMAC - BumpySkies and IFTF]]></title>
-            <description><![CDATA[Decmber 15, 2026]]></description>
+            <title><![CDATA[Statistics in Perl-Stats::LikeR]]></title>
+            <description><![CDATA[Stats::LikeR provides fast, minimal dependency statistics in Perl.<br>There's no second language, and writing code in XS means that it's significantly easier on resources than other statistics packages. Results are checked using R and python's own tests to confirm correctness.]]></description>
+            <pubDate>2026.12.19</pubDate>
+            <guid isPermaLink="false">https://www.youtube.com/watch?v=b1XIuvveyNI</guid>
+            <link>https://www.youtube.com/watch?v=b1XIuvveyNI</link>
             
-            <guid isPermaLink="false">https://boston.pm.org/</guid>
-            <link>https://boston.pm.org/</link>
             
             
-            
-            <author><![CDATA[PerlWeekly]]></author>
+            <author><![CDATA[david_condon]]></author>
             
                 
             
@@ -82,11 +130,11 @@
         </item>
         
         <item>
-            <title><![CDATA[Statistics in Perl-> Stats::LikeR by David Condon]]></title>
-            <description><![CDATA[December 16, 2026]]></description>
+            <title><![CDATA[Frankfurt PM Sozial Meeting]]></title>
+            <description><![CDATA[January 11, 2027 - Frankfurter Küche Hanauer Landstraße 86, 60314 Frankfurt am Main]]></description>
             
-            <guid isPermaLink="false">https://luma.com/qnhmdcmv</guid>
-            <link>https://luma.com/qnhmdcmv</link>
+            <guid isPermaLink="false">http://frankfurt.pm</guid>
+            <link>http://frankfurt.pm</link>
             
             
             
@@ -99,7 +147,23 @@
         
         <item>
             <title><![CDATA[Frankfurt PM Sozial Meeting]]></title>
-            <description><![CDATA[January 11, 2027 - MoschMosch Baseler Arkaden, Wilhelm-Leuschner-Straße 78, 60329 Frankfurt am Main, Deutschland]]></description>
+            <description><![CDATA[February 1, 2027 - MoschMosch Baseler Arkaden, Wilhelm-Leuschner-Straße 78, 60329 Frankfurt am Main, Deutschland]]></description>
+            
+            <guid isPermaLink="false">http://frankfurt.pm</guid>
+            <link>http://frankfurt.pm</link>
+            
+            
+            
+            <author><![CDATA[PerlWeekly]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Frankfurt PM Sozial Meeting]]></title>
+            <description><![CDATA[March 1, 2027 - MoschMosch Baseler Arkaden, Wilhelm-Leuschner-Straße 78, 60329 Frankfurt am Main, Deutschland]]></description>
             
             <guid isPermaLink="false">http://frankfurt.pm</guid>
             <link>http://frankfurt.pm</link>
