@@ -18,24 +18,8 @@
         <ttl></ttl>
         
         <item>
-            <title><![CDATA[Not a great way for paying back what you learned from others]]></title>
-            <description><![CDATA[1318 points | <a href=https://news.ycombinator.com/item?id=50988103 target=_blank>548 comments</a>]]></description>
-            <pubDate>2026-12-21T09:32:34Z</pubDate>
-            <guid isPermaLink="false">https://twitter.com/arthurmensch/status/2134902728568774739</guid>
-            <link>https://twitter.com/arthurmensch/status/2134902728568774739</link>
-            
-            
-            
-            <author><![CDATA[matthieu_bl]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Opus 5.6 can't write a tokenizer]]></title>
-            <description><![CDATA[1121 points | <a href=https://news.ycombinator.com/item?id=50999227 target=_blank>349 comments</a>]]></description>
+            <title><![CDATA["I can't give you that tokenizer"]]></title>
+            <description><![CDATA[2194 points | <a href=https://news.ycombinator.com/item?id=50999227 target=_blank>629 comments</a>]]></description>
             <pubDate>2026-12-21T23:34:20Z</pubDate>
             <guid isPermaLink="false">https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</guid>
             <link>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</link>
@@ -51,7 +35,7 @@
         
         <item>
             <title><![CDATA[Opus 5.6 and Sonnet 5.6]]></title>
-            <description><![CDATA[1047 points | <a href=https://news.ycombinator.com/item?id=50995718 target=_blank>1203 comments</a>]]></description>
+            <description><![CDATA[1192 points | <a href=https://news.ycombinator.com/item?id=50995718 target=_blank>1287 comments</a>]]></description>
             <pubDate>2026-12-21T19:36:02Z</pubDate>
             <guid isPermaLink="false">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</guid>
             <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
@@ -67,7 +51,7 @@
         
         <item>
             <title><![CDATA[I hope Anthropic don’t bring an end to our luck]]></title>
-            <description><![CDATA[872 points | <a href=https://news.ycombinator.com/item?id=50991352 target=_blank>457 comments</a>]]></description>
+            <description><![CDATA[895 points | <a href=https://news.ycombinator.com/item?id=50991352 target=_blank>466 comments</a>]]></description>
             <pubDate>2026-12-21T14:47:45Z</pubDate>
             <guid isPermaLink="false">https://simmsreeve.com/blog/lucky/</guid>
             <link>https://simmsreeve.com/blog/lucky/</link>
@@ -82,24 +66,8 @@
         </item>
         
         <item>
-            <title><![CDATA[Don't cancel your subscriptions, open-source your traces]]></title>
-            <description><![CDATA[748 points | <a href=https://news.ycombinator.com/item?id=50997088 target=_blank>158 comments</a>]]></description>
-            <pubDate>2026-12-21T20:45:25Z</pubDate>
-            <guid isPermaLink="false">https://www.jonat.li/writing/share-your-traces</guid>
-            <link>https://www.jonat.li/writing/share-your-traces</link>
-            
-            
-            
-            <author><![CDATA[davidyli]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
             <title><![CDATA[Pi Roam]]></title>
-            <description><![CDATA[734 points | <a href=https://news.ycombinator.com/item?id=50993391 target=_blank>211 comments</a>]]></description>
+            <description><![CDATA[844 points | <a href=https://news.ycombinator.com/item?id=50993391 target=_blank>232 comments</a>]]></description>
             <pubDate>2026-12-21T17:05:56Z</pubDate>
             <guid isPermaLink="false">https://pi.dev/roam</guid>
             <link>https://pi.dev/roam</link>
@@ -114,8 +82,88 @@
         </item>
         
         <item>
+            <title><![CDATA[Don't cancel your subscriptions, open-source your traces]]></title>
+            <description><![CDATA[800 points | <a href=https://news.ycombinator.com/item?id=50997088 target=_blank>5 comments</a>]]></description>
+            <pubDate>2026-12-21T20:45:25Z</pubDate>
+            <guid isPermaLink="false">https://www.jonat.li/writing/share-your-traces</guid>
+            <link>https://www.jonat.li/writing/share-your-traces</link>
+            
+            
+            
+            <author><![CDATA[davidyli]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Upload your agent logs to accelerate open-source LLM research]]></title>
+            <description><![CDATA[776 points | <a href=https://news.ycombinator.com/item?id=50996047 target=_blank>249 comments</a>]]></description>
+            <pubDate>2026-12-21T19:52:37Z</pubDate>
+            <guid isPermaLink="false">https://commontraces.org/</guid>
+            <link>https://commontraces.org/</link>
+            
+            
+            
+            <author><![CDATA[MonLiH]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[DeepSeek prices may be causing Anthropic to influence government regulations]]></title>
+            <description><![CDATA[744 points | <a href=https://news.ycombinator.com/item?id=51000839 target=_blank>324 comments</a>]]></description>
+            <pubDate>2026-12-22T02:18:16Z</pubDate>
+            <guid isPermaLink="false">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</guid>
+            <link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
+            
+            
+            
+            <author><![CDATA[0xbadcafebee]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Claude won't finish an XSS audit on my own website without “Defense Access”]]></title>
+            <description><![CDATA[713 points | <a href=https://news.ycombinator.com/item?id=51002442 target=_blank>181 comments</a>]]></description>
+            <pubDate>2026-12-22T06:05:14Z</pubDate>
+            <guid isPermaLink="false">https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</guid>
+            <link>https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</link>
+            
+            
+            
+            <author><![CDATA[hoodied]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
+            <title><![CDATA[Kimi K3.2 Flash]]></title>
+            <description><![CDATA[648 points | <a href=https://news.ycombinator.com/item?id=51000756 target=_blank>127 comments</a>]]></description>
+            <pubDate>2026-12-22T02:10:43Z</pubDate>
+            <guid isPermaLink="false">https://www.kimi.ai/blog/kimi-k3-2-flash</guid>
+            <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
+            
+            
+            
+            <author><![CDATA[tocariimaa]]></author>
+            
+                
+            
+            
+        </item>
+        
+        <item>
             <title><![CDATA[There's currently no reason to use Fable 5.2 or Opus 5.5]]></title>
-            <description><![CDATA[617 points | <a href=https://news.ycombinator.com/item?id=50994244 target=_blank>330 comments</a>]]></description>
+            <description><![CDATA[645 points | <a href=https://news.ycombinator.com/item?id=50994244 target=_blank>339 comments</a>]]></description>
             <pubDate>2026-12-21T18:04:34Z</pubDate>
             <guid isPermaLink="false">https://micjm.com/blog/fable-5-2-and-opus-5-5/</guid>
             <link>https://micjm.com/blog/fable-5-2-and-opus-5-5/</link>
@@ -131,7 +179,7 @@
         
         <item>
             <title><![CDATA[OpenAI Voyager]]></title>
-            <description><![CDATA[568 points | <a href=https://news.ycombinator.com/item?id=50990681 target=_blank>400 comments</a>]]></description>
+            <description><![CDATA[625 points | <a href=https://news.ycombinator.com/item?id=50990681 target=_blank>412 comments</a>]]></description>
             <pubDate>2026-12-21T13:58:01Z</pubDate>
             <guid isPermaLink="false">https://openai.com/index/voyager/</guid>
             <link>https://openai.com/index/voyager/</link>
@@ -146,63 +194,15 @@
         </item>
         
         <item>
-            <title><![CDATA[Upload your agent logs to accelerate open-source LLM research]]></title>
-            <description><![CDATA[530 points | <a href=https://news.ycombinator.com/item?id=50996047 target=_blank>68 comments</a>]]></description>
-            <pubDate>2026-12-21T19:52:37Z</pubDate>
-            <guid isPermaLink="false">https://commontraces.org/</guid>
-            <link>https://commontraces.org/</link>
+            <title><![CDATA[Opus 5.6 blocks any research in number theory and algebraic geometry]]></title>
+            <description><![CDATA[593 points | <a href=https://news.ycombinator.com/item?id=50999499 target=_blank>111 comments</a>]]></description>
+            <pubDate>2026-12-21T23:59:00Z</pubDate>
+            <guid isPermaLink="false">https://twitter.com/littmath/status/2135122318204526837</guid>
+            <link>https://twitter.com/littmath/status/2135122318204526837</link>
             
             
             
-            <author><![CDATA[MonLiH]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Meta Spies on Muse Conversations]]></title>
-            <description><![CDATA[472 points | <a href=https://news.ycombinator.com/item?id=50989599 target=_blank>169 comments</a>]]></description>
-            <pubDate>2026-12-21T12:23:01Z</pubDate>
-            <guid isPermaLink="false">https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</guid>
-            <link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
-            
-            
-            
-            <author><![CDATA[ndr]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Working on Servo and improving the web platform for everyone]]></title>
-            <description><![CDATA[425 points | <a href=https://news.ycombinator.com/item?id=50988234 target=_blank>136 comments</a>]]></description>
-            <pubDate>2026-12-21T09:47:28Z</pubDate>
-            <guid isPermaLink="false">https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</guid>
-            <link>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</link>
-            
-            
-            
-            <author><![CDATA[robin_reala]]></author>
-            
-                
-            
-            
-        </item>
-        
-        <item>
-            <title><![CDATA[Google Antigravity on Android and iOS]]></title>
-            <description><![CDATA[403 points | <a href=https://news.ycombinator.com/item?id=50994007 target=_blank>143 comments</a>]]></description>
-            <pubDate>2026-12-21T17:48:14Z</pubDate>
-            <guid isPermaLink="false">https://antigravity.google/blog/antigravity-mobile/</guid>
-            <link>https://antigravity.google/blog/antigravity-mobile/</link>
-            
-            
-            
-            <author><![CDATA[xnx]]></author>
+            <author><![CDATA[yearoftherabbit]]></author>
             
                 
             
